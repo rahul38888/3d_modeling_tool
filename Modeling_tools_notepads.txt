@@ -1,0 +1,17 @@
+<NotepadPlus>
+    <Project name="Mysql_app">
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\checkBoxUpdate.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\createDb.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\exit.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\index.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\login.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\loginErr.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\loginSucc.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\rowUpdate.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\script.js" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\sesionEx.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\style.css" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\swithDb.php" />
+        <File name="D:\Installed\xampp\htdocs\Mysql_utilities\tableUpdate.php" />
+    </Project>
+</NotepadPlus>
