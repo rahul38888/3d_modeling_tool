@@ -1,8 +1,10 @@
 # 3D Modeling Tool
 
+> **NOTE**: This repo contain window executable file which is safe to run
+
 A 3D modeling application supporting primitive objects, lighting, Bezier curves, surfaces, and a particle system. Built with OpenGL.
 
-> **Download:** Pre-compiled executable, all libraries, and related files are available [here](https://drive.google.com/folderview?id=0B3rW_i_M0kWzb0FqVG9DQlhFc0E&usp=sharing).
+You can download pre-compiled executable, all libraries, and related files from [bin](bin/). Just download bin folder and run [modeling_tool.exe](bin/modeling_tool.exe).
 
 ---
 
